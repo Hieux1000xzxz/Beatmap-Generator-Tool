@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Thống Biên Soạn & Thử Nghiệm Nhịp Điệu",
+  "description": "Hệ thống biên soạn bản đồ nhịp điệu hành động (Action Beatmap Editor) đồng bộ hóa tín hiệu âm thanh và thời gian thực thế đối tượng chuyển động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
